@@ -1,0 +1,9 @@
+{
+  "name": "Salamiya Production",
+  "short_name": "Salamiya",
+  "description": "Cinematic Excellence",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#c9a84c",
+  "background_color": "#0a0a0a"
+}

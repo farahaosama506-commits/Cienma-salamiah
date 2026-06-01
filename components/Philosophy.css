@@ -1,0 +1,103 @@
+.philosophy {
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary-dark) 100%);
+  position: relative;
+}
+
+.philosophy-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.philosophy-quote {
+  position: relative;
+  padding: 40px;
+}
+
+.quote-mark {
+  font-size: 80px;
+  color: var(--accent-gold);
+  opacity: 0.3;
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: serif;
+}
+
+html[dir="rtl"] .quote-mark {
+  left: auto;
+  right: 0;
+}
+
+.quote-text {
+  font-size: 24px;
+  line-height: 1.6;
+  font-weight: 300;
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.quote-author {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.author-name {
+  font-size: 16px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: var(--accent-gold);
+}
+
+.author-title {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: var(--text-gray);
+}
+
+.philosophy-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stat-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.stat-label {
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: var(--text-gray);
+}
+
+@media (max-width: 768px) {
+  .philosophy-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .quote-text {
+    font-size: 18px;
+  }
+  
+  .philosophy-stats {
+    gap: 20px;
+  }
+  
+  .stat-number {
+    font-size: 32px;
+  }
+}
